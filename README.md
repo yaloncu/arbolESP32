@@ -83,19 +83,5 @@ Notas de seguridad
 - No conectes cargas grandes directamente a los pines del ESP32: usa transistores o drivers si los LEDs requieren más corriente.
 - Comprueba si tu sensor necesita 3.3V o 5V y conéctalo correctamente para evitar daños.
 
-¿Quieres que lo adapte más?
--------------------------
-Puedo:
-- Añadir un esquema ASCII o una imagen de conexión.
-- Cambiar la melodía por otra o añadir varias melodías seleccionables.
-- Convertir el proyecto a usar una tira WS2812B (direccionable) en vez de LEDs discretos.
-
-Licencia y autor
 -----------------
-- Autor: (tu nombre). Puedes cambiarlo por tu nombre real.
-- Licencia: MIT (modifica si prefieres otra).
-
-------------------------------------------------------------------------------
-Archivo fuente principal: `pruebaClase1.ino` (ruta: `c:\Users\Yaiza\Documents\Arduino\pruebaClase1\pruebaClase1.ino`)
-
-Si quieres, puedo añadir un diagrama de conexión o actualizar el README con tu nombre y la licencia exacta.
+- Autor: Yaiza
